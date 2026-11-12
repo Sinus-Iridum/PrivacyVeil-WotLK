@@ -1,0 +1,7 @@
+PrivacyVeil WotLK 3.3.5a v1.06.000 - tab-specific decoy rebuild
+
+- Rebuilt the fake workspace navigation so every top tab owns its own category list.
+- Clicking a top tab now refreshes the left-side list instead of reusing the same generic list everywhere.
+- Clicking a left-side category now changes the active workspace data, row values, labels, and status text.
+- Kept the existing full-screen framework and overlay behavior intact.
+- Removed the requested blocked terms from visible fake workspace wording.

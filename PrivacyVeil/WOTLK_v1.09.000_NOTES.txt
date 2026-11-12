@@ -1,0 +1,9 @@
+PrivacyVeil WotLK 3.3.5a v1.09.000 - standalone control center GUI
+
+- Rebuilt the standalone configuration window into a larger full-suite style control center.
+- Added tree-style left navigation with General, Overlay, Appearance, Controls, Integration, Workspace, Advanced, and About pages.
+- Added dark grouped panels, custom switches, custom sliders, compact status cards, live overlay appearance preview, and a persistent last-opened config page.
+- Added minimap-angle controls and live LibDataBroker status display to the standalone GUI.
+- Added workspace state inspection and a focused Clear Fake State action without resetting real PrivacyVeil settings.
+- Kept the Blizzard AddOns options panel unused.
+- No third-party GUI assets or libraries were copied or added as dependencies.

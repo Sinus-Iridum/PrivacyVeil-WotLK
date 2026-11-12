@@ -1,0 +1,9 @@
+PrivacyVeil WotLK 3.3.5a v1.07.001
+
+Release metadata update only.
+
+- Updated the public author name to Sinus_Iridum.
+- Added Sinus_Iridum as maintainer metadata.
+- Advanced the release revision from 1.07.000 to 1.07.001.
+- Preserved all v1.07.000 functionality and decoy workspace behavior unchanged.
+- PrivacyVeil is an original project, not a fork of a third-party addon, so no fork-source filename tag or fork metadata is used.

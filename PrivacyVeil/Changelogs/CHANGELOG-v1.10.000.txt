@@ -1,0 +1,4 @@
+PrivacyVeil v1.10.000
+
+- Replaced the workspace screen with separate areas for mail, documents, calendar, and
+  other views.

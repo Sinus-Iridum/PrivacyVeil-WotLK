@@ -1,0 +1,8 @@
+PrivacyVeil v1.08.000
+
+- Added bounded per-page caching so revisiting a tab/category reuses its existing UI
+  instead of allocating another copy.
+- Corrected panel-opacity rendering so fill alpha is applied once rather than being
+  compounded by both a solid texture and backdrop fill.
+- Removed the old forced 0.25-to-0.86 opacity migration so deliberate low-opacity
+  settings stay untouched.

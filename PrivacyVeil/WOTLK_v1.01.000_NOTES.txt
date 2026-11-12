@@ -1,0 +1,10 @@
+PrivacyVeil WotLK 3.3.5a v1.01.000
+
+- Removed Blizzard Interface Options registration. /pv config now opens a standalone PrivacyVeil config window.
+- Rebuilt configuration UI with custom edit boxes instead of default Blizzard InputBoxTemplate boxes.
+- Changed migrated/default background opacity from 0.97 to 0.86.
+- Added typed numeric boxes for background opacity, fake UI panel opacity, and RGB background color.
+- Opacity can now be set from 0.00 to 1.00 instead of being capped at 0.25 minimum.
+- Added panel opacity so the fake addon UI can be fully opaque while background dimming remains adjustable.
+- Reworked decoy mode into a full-screen, clickable fake addon/config UI with tabs, category selection, checkboxes, buttons, sliders, and editable fields.
+- Added /pv panelopacity <0-1>.

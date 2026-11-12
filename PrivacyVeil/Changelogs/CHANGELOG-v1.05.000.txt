@@ -1,0 +1,6 @@
+PrivacyVeil v1.05.000
+
+- Rebuilt the decoy workspace content again with unique content for every top tab.
+- Added new fake tabs: Overview, Modules, Layout Rules, Input Map, Records, Transfer,
+  Audit.
+- Replaced the left category list with a new set of safe neutral category names.

@@ -1,0 +1,4 @@
+PrivacyVeil v1.10.001
+
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.

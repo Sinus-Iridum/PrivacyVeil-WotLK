@@ -1,0 +1,8 @@
+PrivacyVeil WotLK 3.3.5a v1.04.000 - fake GUI content rewrite
+
+- Rewrote the fake overlay GUI content from scratch.
+- Replaced the prior fake tab/category wording with a new generic workspace/control-center style.
+- New tabs: Dashboard, Modules, Visual Rules, Input Mapper, Data Stores, Sync Center, Diagnostics.
+- New work areas/categories such as Startup, Frame Layers, Window Rules, Panel Skins, Action Routing, Chat Capture, Tooltip Parser, Bag Scanner, Recovery, Import Tools, Export Tools, Maintenance, and more.
+- Added new fake tables, module lists, sliders, edit boxes, state buttons, and checkboxes.
+- All content remains cosmetic/stateful only; it is intended to feel like an interactive addon configuration panel while PrivacyVeil is active.

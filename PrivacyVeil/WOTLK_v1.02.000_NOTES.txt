@@ -1,0 +1,7 @@
+PrivacyVeil WotLK 3.3.5a v1.02.000
+
+- Fixed overlap in the standalone configuration GUI emergency-key section.
+- Made fake decoy controls explicitly mouse-enabled and registered for clicks.
+- Raised fake controls above the overlay/background so clicks reach buttons, checkboxes, sliders, tabs, categories, and fake edit boxes.
+- Added solid texture backing to PrivacyVeil panels. Panel opacity 1.00 now produces an actually opaque panel instead of the WoW tooltip texture bleeding through.
+- Migrates old opacity value 0.25 back to the safer default 0.86, because early builds could leave users stuck at the old slider floor.

@@ -1,0 +1,5 @@
+PrivacyVeil v1.03.000
+
+- Added an optional screen edge/corner censor toggle, disabled by default.
+- Added /pv edges, /pv corners, and /pv coveredges slash command aliases.
+- Added a solid full-screen backing layer when edge/corner censor is enabled.

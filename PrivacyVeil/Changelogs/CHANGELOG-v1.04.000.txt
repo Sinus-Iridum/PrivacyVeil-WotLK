@@ -1,0 +1,7 @@
+PrivacyVeil v1.04.000
+
+- Replaced the prior fake tab/category wording with a new generic
+  workspace/control-center style.
+- Added new fake tables, module lists, sliders, edit boxes, state buttons, and
+  checkboxes.
+- Rewrote the fake overlay GUI content from scratch.

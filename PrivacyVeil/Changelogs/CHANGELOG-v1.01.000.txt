@@ -1,0 +1,7 @@
+PrivacyVeil v1.01.000
+
+- Removed Blizzard Interface Options registration. /pv config now opens a standalone
+  PrivacyVeil config window.
+- Rebuilt configuration UI with custom edit boxes instead of default Blizzard
+  InputBoxTemplate boxes.
+- Changed migrated/default background opacity from 0.97 to 0.86.

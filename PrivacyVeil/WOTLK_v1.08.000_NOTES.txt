@@ -1,0 +1,20 @@
+PrivacyVeil WotLK 3.3.5a v1.08.000 - stability and cleanup release
+
+- Reworked decoy navigation so the outer shell is created once and reused instead of recreated on every click.
+- Added bounded per-page caching so revisiting a tab/category reuses its existing UI instead of allocating another copy.
+- Panel-opacity changes now update existing panels directly instead of rebuilding the decoy repeatedly while dragging the slider.
+- Corrected panel-opacity rendering so fill alpha is applied once rather than being compounded by both a solid texture and backdrop fill.
+- Made the Block Mouse setting apply to the decoy shell and alternate styles as well as the root overlay.
+- Namespaced fake button/checkbox state by tab and category.
+- Fake edit-box text and fake slider positions now persist through SavedVariables.
+- Preserved decoy navigation between addon upgrades; releases no longer reset the selected tab/category merely because the build number changed.
+- Removed the old forced 0.25-to-0.86 opacity migration so deliberate low-opacity settings stay untouched.
+- Emergency-key changes now verify SetBinding success and remove stale PrivacyVeil bindings only after the replacement succeeds.
+- Existing duplicate PrivacyVeil bindings are normalized when the configured key is valid.
+- Reset Defaults now synchronizes live mouse, sound, Escape, minimap, background, panel-opacity, geometry, style and binding state.
+- Mute Sound now reacts immediately while the overlay is open and restores the prior sound CVar on logout/reload.
+- LibDataBroker creation can retry when libraries become available later during addon loading.
+- Added adaptive scaling for the decoy/log displays and standalone configuration window on smaller resolutions.
+- Fixed the custom numeric edit-box SetNumeric bug.
+- Reworked simple/log alternate styles so they remain neutral decoy screens.
+- Cleaned release-note text files out of the .toc runtime load list; notes remain packaged as documentation.

@@ -1,0 +1,14 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/PrivacyVeil-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 30300
+## Title: Privacy Veil
+## Notes: Full-screen privacy overlay and decoy addon panel for WotLK 3.3.5a.
+## Author: Sinus_Iridum
+## Version: 1.10.001
+## X-PrivacyVeilBuild: WotLK 3.3.5a v1.10.001
+## X-Maintainer: Sinus_Iridum
+## SavedVariables: PrivacyVeilDB
+## OptionalDeps: LibDataBroker-1.1, Titan
+
+Bindings.xml
+PrivacyVeil.lua

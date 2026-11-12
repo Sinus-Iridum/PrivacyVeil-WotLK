@@ -1,0 +1,9 @@
+PrivacyVeil WotLK 3.3.5a v1.05.000 - full fake workspace content rebuild
+
+- Rebuilt the decoy workspace content again with unique content for every top tab.
+- Added new fake tabs: Overview, Modules, Layout Rules, Input Map, Records, Transfer, Audit.
+- Replaced the left category list with a new set of safe neutral category names.
+- Category clicks now visibly affect the current workspace content and status text.
+- Each tab now contains different controls, rows, fields, toggles, sliders, and action buttons.
+- All fake controls update state, labels, or the bottom status bar so the workspace feels active.
+- Removed the requested forbidden words from visible fake workspace content.

@@ -1,0 +1,8 @@
+PrivacyVeil v1.09.000
+
+- Rebuilt the standalone configuration window into a larger full-suite style control
+  center.
+- Added tree-style left navigation with General, Overlay, Appearance, Controls,
+  Integration, Workspace, Advanced, and About pages.
+- Added dark grouped panels, custom switches, custom sliders, compact status cards,
+  live overlay appearance preview, and a persistent last-opened config page.

@@ -1,0 +1,7 @@
+PrivacyVeil v1.07.000 - diverse decoy workspaces
+
+- Rebuilt the fake overlay content around a wider office/control-suite style rather than DBM/Prat-like tables.
+- Each top tab has its own left-side list.
+- Each left-side category now opens a different screen type by position: dashboard, document desk, spreadsheet ledger, calendar, mail router, database console, network monitor, board manager, budget sheet, form builder, console trace, and visual workshop.
+- Fake controls remain clickable and stateful so the overlay looks actively configurable.
+- The decoy vocabulary avoids the previously blocked terms.

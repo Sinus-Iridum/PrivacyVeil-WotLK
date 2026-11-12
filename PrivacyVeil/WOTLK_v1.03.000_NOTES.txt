@@ -1,0 +1,8 @@
+PrivacyVeil WotLK 3.3.5a v1.03.000
+
+- Added an optional screen edge/corner censor toggle, disabled by default.
+- Added /pv edges, /pv corners, and /pv coveredges slash command aliases.
+- Added a solid full-screen backing layer when edge/corner censor is enabled. This hides border bleed and makes transparent decoy panels show black behind them instead of the game world.
+- Expanded PrivacyVeil's standalone config panel and added the new edge/corner option there.
+- Reworked the fake decoy UI so buttons, checks, and categories now visibly change state and remember fake states between rebuilds.
+- Category selection now changes the central fake settings content so it feels more like a real configuration panel.

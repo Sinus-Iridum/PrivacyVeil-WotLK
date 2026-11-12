@@ -1,0 +1,13 @@
+PrivacyVeil WotLK 3.3.5a v1.10.000 - new professional decoy workspace
+
+- Replaced the former repeated fake-screen collection with a new Northstar Operations Workspace interface.
+- Added 11 distinct work-oriented areas: Home, Mail, Documents, Calendar, Projects, Data, Operations, Design, Automation, Reports and Archive.
+- Added six navigation sections per area, with per-area selection remembered independently.
+- Added varied screen layouts: dashboard cards and queues, message list and reading pane, document editor, weekly calendar, movable project board, editable register, service tiles, design preview, workflow builder, trend report and archive browser.
+- Added interactive local controls for editing text, toggling flags, moving project cards, changing calendar blocks, selecting palettes, adjusting sliders, reviewing records and staging local actions.
+- Fake fields, toggles and slider values persist per workspace section and control.
+- Navigation reuses cached screens; changing tabs or categories does not create a new screen tree each time.
+- Replaced standard Blizzard-style fake buttons with custom muted slate/teal controls and removed bright red styling from the decoy interface.
+- Kept the standalone configuration GUI and the privacy overlay's real settings separate from the decoy workspace.
+- Added a quick guide and useful pinned shortcuts.
+- No third-party GUI libraries, addon dependencies or copied assets added.

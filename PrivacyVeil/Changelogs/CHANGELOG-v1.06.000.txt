@@ -1,0 +1,6 @@
+PrivacyVeil v1.06.000
+
+- Rebuilt the fake workspace navigation so every top tab owns its own category list.
+- Removed the requested blocked terms from visible fake workspace wording.
+- Clicking a top tab now refreshes the left-side list instead of reusing the same
+  generic list everywhere.

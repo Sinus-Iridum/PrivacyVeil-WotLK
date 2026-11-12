@@ -1,0 +1,77 @@
+PrivacyVeil for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/PrivacyVeil-WotLK
+
+v1.10.001
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.10.000
+- Replaced the workspace screen with separate areas for mail, documents, calendar, and
+  other views.
+
+v1.09.000
+- Rebuilt the standalone configuration window into a larger full-suite style control
+  center.
+- Added tree-style left navigation with General, Overlay, Appearance, Controls,
+  Integration, Workspace, Advanced, and About pages.
+- Added dark grouped panels, custom switches, custom sliders, compact status cards,
+  live overlay appearance preview, and a persistent last-opened config page.
+
+v1.08.000
+- Added bounded per-page caching so revisiting a tab/category reuses its existing UI
+  instead of allocating another copy.
+- Corrected panel-opacity rendering so fill alpha is applied once rather than being
+  compounded by both a solid texture and backdrop fill.
+- Removed the old forced 0.25-to-0.86 opacity migration so deliberate low-opacity
+  settings stay untouched.
+
+v1.07.001
+- Updated the public author name to Sinus_Iridum.
+- Added Sinus_Iridum as maintainer metadata.
+- Advanced the release revision from 1.07.000 to 1.07.001.
+
+v1.07.000
+- Rebuilt the fake overlay content around a wider office/control-suite style rather
+  than DBM/Prat-like tables.
+- Each top tab has its own left-side list.
+- Fake controls remain clickable and stateful so the overlay looks actively
+  configurable.
+
+v1.06.000
+- Rebuilt the fake workspace navigation so every top tab owns its own category list.
+- Removed the requested blocked terms from visible fake workspace wording.
+- Clicking a top tab now refreshes the left-side list instead of reusing the same
+  generic list everywhere.
+
+v1.05.000
+- Rebuilt the decoy workspace content again with unique content for every top tab.
+- Added new fake tabs: Overview, Modules, Layout Rules, Input Map, Records, Transfer,
+  Audit.
+- Replaced the left category list with a new set of safe neutral category names.
+
+v1.04.000
+- Replaced the prior fake tab/category wording with a new generic
+  workspace/control-center style.
+- Added new fake tables, module lists, sliders, edit boxes, state buttons, and
+  checkboxes.
+- Rewrote the fake overlay GUI content from scratch.
+
+v1.03.000
+- Added an optional screen edge/corner censor toggle, disabled by default.
+- Added /pv edges, /pv corners, and /pv coveredges slash command aliases.
+- Added a solid full-screen backing layer when edge/corner censor is enabled.
+
+v1.02.000
+- Fixed overlap in the standalone configuration GUI emergency-key section.
+- Added solid texture backing to PrivacyVeil panels.
+- Made fake decoy controls explicitly mouse-enabled and registered for clicks.
+
+v1.01.000
+- Removed Blizzard Interface Options registration. /pv config now opens a standalone
+  PrivacyVeil config window.
+- Rebuilt configuration UI with custom edit boxes instead of default Blizzard
+  InputBoxTemplate boxes.
+- Changed migrated/default background opacity from 0.97 to 0.86.
+

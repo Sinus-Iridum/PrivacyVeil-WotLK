@@ -1,0 +1,5 @@
+PrivacyVeil v1.07.001
+
+- Updated the public author name to Sinus_Iridum.
+- Added Sinus_Iridum as maintainer metadata.
+- Advanced the release revision from 1.07.000 to 1.07.001.

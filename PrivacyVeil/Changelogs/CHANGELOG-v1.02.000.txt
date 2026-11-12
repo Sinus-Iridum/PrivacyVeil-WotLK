@@ -1,0 +1,5 @@
+PrivacyVeil v1.02.000
+
+- Fixed overlap in the standalone configuration GUI emergency-key section.
+- Added solid texture backing to PrivacyVeil panels.
+- Made fake decoy controls explicitly mouse-enabled and registered for clicks.

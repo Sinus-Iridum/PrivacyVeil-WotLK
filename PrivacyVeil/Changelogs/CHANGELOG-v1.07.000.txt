@@ -1,0 +1,7 @@
+PrivacyVeil v1.07.000
+
+- Rebuilt the fake overlay content around a wider office/control-suite style rather
+  than DBM/Prat-like tables.
+- Each top tab has its own left-side list.
+- Fake controls remain clickable and stateful so the overlay looks actively
+  configurable.

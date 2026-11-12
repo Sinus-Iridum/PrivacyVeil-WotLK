@@ -1,0 +1,5 @@
+<Bindings>
+    <Binding name="PRIVACYVEIL_TOGGLE" header="PRIVACYVEIL">
+        PrivacyVeil_Toggle()
+    </Binding>
+</Bindings>
